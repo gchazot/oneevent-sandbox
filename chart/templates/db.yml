@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: postgresdb
-          image: postgres
+          image: {{ .Values.db.image }}
           ports:
             - containerPort: 5432
           envFrom:
